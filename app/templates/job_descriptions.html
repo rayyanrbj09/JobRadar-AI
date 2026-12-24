@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b29">
+  <title>Job Description Library · JobRadar AI</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="JobRadar AI home"><span class="brand-mark">J</span><span>JobRadar <b>AI</b></span></a>
+    <nav class="top-nav"><a class="nav-link" href="/">Resumes</a><a class="nav-link active" href="/job-descriptions">Job descriptions</a></nav>
+  </header>
+  <main class="page-shell jd-shell">
+    <section class="intro jd-intro">
+      <div class="eyebrow"><span class="eyebrow-line"></span> PHASE 02 · JOB DESCRIPTION INTELLIGENCE</div>
+      <h1>Understand the<br><em>opportunity.</em></h1>
+      <p class="intro-copy">Save a job description to extract its stated role details, qualifications, and responsibilities. Unspecified details stay blank.</p>
+    </section>
+    <section class="jd-layout">
+      <div class="jd-submit-panel">
+        <div class="eyebrow">NEW SUBMISSION</div>
+        <h2>Add a job description</h2>
+        <form id="jd-text-form" class="jd-form">
+          <label for="jd-text">Paste job description</label>
+          <textarea id="jd-text" name="text" maxlength="200000" placeholder="Paste the full job description here…" required></textarea>
+          <div class="form-footer"><span>Up to 200,000 characters</span><button class="button primary" type="submit">Extract and save</button></div>
+        </form>
+        <div class="or-divider"><span>OR UPLOAD A FILE</span></div>
+        <form id="jd-file-form" class="jd-file-form">
+          <label class="jd-file-drop" for="jd-file"><span class="upload-symbol">↥</span><span><b>Choose a PDF or TXT file</b><small>Up to 10 MB · PDF text extraction</small></span><input id="jd-file" type="file" accept=".pdf,.txt,application/pdf,text/plain" required></label>
+          <button class="button" type="submit">Upload and save</button>
+        </form>
+        <p class="jd-error" id="jd-error" role="alert" hidden></p>
+      </div>
+      <section class="jd-library-panel" aria-labelledby="jd-library-heading">
+        <div class="jd-library-head"><div><div class="eyebrow">YOUR SAVED JDS</div><h2 id="jd-library-heading">Job Description Library <span id="jd-count">0 saved</span></h2></div><button id="jd-refresh" class="button subtle" type="button">Refresh</button></div>
+        <div id="jd-library" class="jd-library" aria-live="polite"><p class="loading-state">Loading saved descriptions…</p></div>
+      </section>
+    </section>
+    <section id="jd-detail" class="jd-detail" hidden aria-live="polite"></section>
+    <footer class="footer"><span>JOBRADAR AI <b>·</b> JOB DESCRIPTION INTELLIGENCE</span><span>Phase 02 <b>·</b> Local library</span></footer>
+  </main>
+  <div id="jd-toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/static/job_descriptions.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+"""JobRadar AI application package."""
+

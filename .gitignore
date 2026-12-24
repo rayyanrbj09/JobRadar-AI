@@ -1,0 +1,14 @@
+.venv/
+.deps/
+.test-tmp/
+pytest-cache-files-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
